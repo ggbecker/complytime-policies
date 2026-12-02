@@ -9,7 +9,7 @@ metadata:
     name: ComplianceAsCode Project
     type: Software
     uri: https://github.com/ComplianceAsCode/content
-  date: '2026-09-10T19:10:43Z'
+  date: '2026-12-02T23:03:06Z'
   mapping-references:
     - id: nist-800-53-rev5-rhel8
       title: NIST SP 800-53 Rev 5 Control Catalog for RHEL8
@@ -92,12 +92,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_accounts_maximum_age_login_defs
-          label: Accounts Maximum Age Login Defs
-          description: ComplianceAsCode sets var_accounts_maximum_age_login_defs to '365' for this control.
-          accepted-values:
-            - '365'
     - id: accounts_no_uid_except_zero
       requirement-id: accounts_no_uid_except_zero
       frequency: on-demand
@@ -903,12 +897,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_auditd_disk_error_action
-          label: Auditd Disk Error Action
-          description: ComplianceAsCode sets var_auditd_disk_error_action to 'cis_rhel8' for this control.
-          accepted-values:
-            - cis_rhel8
     - id: auditd_data_disk_full_action
       requirement-id: auditd_data_disk_full_action
       frequency: on-demand
@@ -916,12 +904,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_auditd_disk_full_action
-          label: Auditd Disk Full Action
-          description: ComplianceAsCode sets var_auditd_disk_full_action to 'cis_rhel8' for this control.
-          accepted-values:
-            - cis_rhel8
     - id: auditd_data_retention_admin_space_left_action
       requirement-id: auditd_data_retention_admin_space_left_action
       frequency: on-demand
@@ -2826,12 +2808,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_selinux_state
-          label: Selinux State
-          description: ComplianceAsCode sets var_selinux_state to 'enforcing' for this control.
-          accepted-values:
-            - enforcing
     - id: service_auditd_enabled
       requirement-id: service_auditd_enabled
       frequency: on-demand
@@ -3259,12 +3235,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: sysctl_net_ipv4_conf_all_rp_filter_value
-          label: Sysctl Net Ipv4 Conf All Rp Filter
-          description: ComplianceAsCode sets sysctl_net_ipv4_conf_all_rp_filter_value to 'enabled' for this control.
-          accepted-values:
-            - enabled
     - id: sysctl_net_ipv4_conf_all_secure_redirects
       requirement-id: sysctl_net_ipv4_conf_all_secure_redirects
       frequency: on-demand
