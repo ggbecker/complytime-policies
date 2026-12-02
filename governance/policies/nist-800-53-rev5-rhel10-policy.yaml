@@ -9,7 +9,7 @@ metadata:
     name: ComplianceAsCode Project
     type: Software
     uri: https://github.com/ComplianceAsCode/content
-  date: '2026-09-10T19:10:45Z'
+  date: '2026-12-02T23:03:09Z'
   mapping-references:
     - id: nist-800-53-rev5-rhel10
       title: NIST SP 800-53 Rev 5 Control Catalog for RHEL10
@@ -1004,12 +1004,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_auditd_disk_error_action
-          label: Auditd Disk Error Action
-          description: ComplianceAsCode sets var_auditd_disk_error_action to 'cis_rhel10' for this control.
-          accepted-values:
-            - cis_rhel10
     - id: auditd_data_disk_full_action
       requirement-id: auditd_data_disk_full_action
       frequency: on-demand
@@ -1017,12 +1011,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: var_auditd_disk_full_action
-          label: Auditd Disk Full Action
-          description: ComplianceAsCode sets var_auditd_disk_full_action to 'cis_rhel10' for this control.
-          accepted-values:
-            - cis_rhel10
     - id: auditd_data_retention_action_mail_acct
       requirement-id: auditd_data_retention_action_mail_acct
       frequency: on-demand
@@ -3255,12 +3243,6 @@ adherence:
         - id: openscap-automated
           type: Behavioral
           mode: Automated
-      parameters:
-        - id: sysctl_net_ipv4_conf_all_rp_filter_value
-          label: Sysctl Net Ipv4 Conf All Rp Filter
-          description: ComplianceAsCode sets sysctl_net_ipv4_conf_all_rp_filter_value to 'enabled' for this control.
-          accepted-values:
-            - enabled
     - id: sysctl_net_ipv4_conf_all_secure_redirects
       requirement-id: sysctl_net_ipv4_conf_all_secure_redirects
       frequency: on-demand
